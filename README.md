@@ -1,27 +1,10 @@
-# Placify | AI-Powered Mock Interview Platform
-
-**Prepare smarter. Practice confidently. Improve with personalized AI feedback.**
-
-Placify is a full-stack interview preparation platform that converts a candidate's resume, self-description and target job description into a personalized preparation plan. It combines AI-generated interview questions, voice-based mock interviews and performance evaluation in one web application.
-
-[![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)](https://react.dev/)
-[![Node.js](https://img.shields.io/badge/Node.js-22-339933?logo=node.js&logoColor=white)](https://nodejs.org/)
-[![Express](https://img.shields.io/badge/Express-5-000000?logo=express)](https://expressjs.com/)
-[![MongoDB](https://img.shields.io/badge/MongoDB-Atlas-47A248?logo=mongodb&logoColor=white)](https://www.mongodb.com/atlas)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
-[![Render](https://img.shields.io/badge/Hosted_on-Render-46E3B7?logo=render&logoColor=black)](https://render.com/)
-
-## Live Demo
-
-**[Launch Placify](https://placify-dzxq.onrender.com)** · [GitHub repository](https://github.com/Nirjala-pagare/Placify)
-
-> The application is hosted on Render. A free instance may take some time to start after inactivity. AI features depend on provider availability and usage quotas.
+# AI-Powered Mock Interview Platform
 
 ## Problem Statement
 
 Traditional interview preparation often relies on generic question banks and lacks personalized feedback. Students and job seekers need a way to identify role-specific skill gaps, practice realistic interviews and understand how to improve their answers.
 
-Placify addresses this problem by combining resume-based preparation, spoken interview practice and AI-assisted feedback in a single workflow.
+Soution addresses this problem by combining resume-based preparation, spoken interview practice and AI-assisted feedback in a single workflow.
 
 ## Key Features
 
@@ -130,8 +113,7 @@ Placify/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/Nirjala-pagare/Placify.git
-cd Placify
+git clone https://github.com/maheshdasarwad/Task_F_I.git
 ```
 
 ### 2. Install dependencies
@@ -208,7 +190,7 @@ Protected endpoints require an authenticated session.
 
 ## Production Deployment
 
-Placify is deployed as a single Render Node web service with MongoDB Atlas.
+Deployed as a single Render Node web service with MongoDB Atlas.
 
 | Setting | Value |
 | --- | --- |
@@ -228,26 +210,5 @@ npm ci --prefix backend && npm ci --include=dev --prefix frontend && npm run bui
 ```bash
 cd backend && node server.js
 ```
-
-Set the required environment variables in Render, allow its outbound network access in Atlas, and use the platform-provided `PORT`. Express serves `frontend/dist` with an SPA fallback for frontend routes. Keep API routing separate from the SPA fallback.
-
-## Reliability and Security
-
-- Protected API routes and password hashing.
-- Environment-based configuration and separate database storage.
-- Report-generation retry handling and response validation, as implemented in the reported reliability update.
-- Safe retry of failed interview completion without discarding submitted answers.
-- Production same-origin API routing.
-
-AI providers may return quota, overload or timeout errors. A successful deployment does not guarantee every external API request succeeds. Review dependency audit findings before wider public use; do not blindly apply breaking dependency upgrades.
-
-## Future Enhancements
-
-- Interview performance trends and progress analytics.
-- Topic-wise practice and adaptive question difficulty.
-- Additional language support for voice interviews.
-- Automated integration tests and CI checks.
-- Improved dependency security, bundle optimization and accessibility.
-
 
 Built to help students and job seekers prepare for interviews with greater clarity and confidence.
